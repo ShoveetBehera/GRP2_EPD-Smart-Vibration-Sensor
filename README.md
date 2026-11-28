@@ -118,7 +118,7 @@ The inference time per window is shown on the web page.
 
 | Name | Roll no. |
 |---|---|
-| Shoveet Kumar Behera | 2430122 |
+| Shoveet Kumar Behera(LEAD) | 2430122 |
 | Rohit Mishra | 2430184 |
 | Ali Mohammad Imam | 2430077 |
 | Siddharth Patel | 2430126 |
